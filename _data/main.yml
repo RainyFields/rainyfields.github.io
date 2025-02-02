@@ -1,7 +1,7 @@
 # Image, author, signature in the sidebar
 
 image: /assets/images/avatar.jpg
-author: Zhaocheng Zhu
+author: Xiaoxuan Lei
 signature: Researcher
 email:
 
@@ -33,15 +33,15 @@ polygon:
 # Social icons in the sidebar
 # use font awesome icon code in the 'icon:' value
 social:
-  - title: Google Scholar
-    icon: ai-google-scholar
-    link: https://scholar.google.com/citations?user=Qd8JumkAAAAJ
-  - title: GitHub
-    icon: fa-github
-    link: https://github.com/KiddoZhu
+#  - title: Google Scholar
+#    icon: ai-google-scholar
+#    link: https://scholar.google.com/citations?user=Qd8JumkAAAAJ
+#  - title: GitHub
+#    icon: fa-github
+#    link: https://github.com/KiddoZhu
   - title: LinkedIn
     icon: fa-linkedin
-    link: https://www.linkedin.com/in/zhaocheng-zhu-24756213b/
-  - title: Twitter
-    icon: fa-twitter
-    link: https://x.com/zhu_zhaocheng
+    link: https://www.linkedin.com/in/xiaoxuanlei/
+#  - title: Twitter
+#    icon: fa-twitter
+#    link: https://x.com/zhu_zhaocheng

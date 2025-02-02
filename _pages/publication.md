@@ -7,6 +7,6 @@ pagination:
   collection: papers
 ---
 
-{% include publications.html %}
+[comment]: <> ({% include publications.html %})
 
-{% include trails.html %}
+[comment]: <> ({% include trails.html %})

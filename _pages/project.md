@@ -7,6 +7,6 @@ pagination:
   enabled: true
 ---
 
-Here are projects that I developed with others. You may find them useful if you work on machine learning, or more generally, computer science.
+[comment]: <> (Here are projects that I developed with others. You may find them useful if you work on machine learning, or more generally, computer science.)
 
-{% include projects.html %}
+[comment]: <> ({% include projects.html %})

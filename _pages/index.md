@@ -7,10 +7,14 @@ pagination:
   collection: papers
   category:
     - selected
-gallery:
-  - title: A symphony of the far north
-    image: /assets/images/artworks/tombstone.jpg
----
+
+[comment]: <> (gallery:)
+
+[comment]: <> (  - title: A symphony of the far north)
+
+[comment]: <> (    image: /assets/images/artworks/tombstone.jpg)
+
+[comment]: <> (---)
 
 random placeholder
 [Mila]: https://mila.quebec/en/
