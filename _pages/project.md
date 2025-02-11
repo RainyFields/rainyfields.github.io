@@ -4,9 +4,9 @@ title: Projects
 permalink: /projects/
 pagination:
   collection: projects
-  enabled: true
+
 ---
 
-[comment]: <> (Here are projects that I developed with others. You may find them useful if you work on machine learning, or more generally, computer science.)
+Here are some of the projects I have worked on:
 
-[comment]: <> ({% include projects.html %})
+{% include projects.html %}

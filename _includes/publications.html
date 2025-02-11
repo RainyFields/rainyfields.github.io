@@ -1,9 +1,9 @@
-{% for paper in paginator.posts %}
+{% for paper in site.papers %}
 <div class="blog cards borders blog-list">
   <div class="image" style="background-image: url({{ paper.image }});"></div>
   <div class="content">
-	{% assign me = site.data.main.author %}
-	{% assign bold_me = "<b>" | append: site.data.main.author | append: "</b>" %}
+    {% assign me = site.data.main.author %}
+    {% assign bold_me = "<b>" | append: site.data.main.author | append: "</b>" %}
     <h5 class="title">{{ paper.title }}</h5>
     {% for author in paper.authors %}
       {{ author | replace: me, bold_me }}{% if author != paper.authors.last %},{% endif %}

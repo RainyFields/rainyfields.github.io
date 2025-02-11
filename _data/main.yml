@@ -2,8 +2,8 @@
 
 image: /assets/images/avatar.jpg
 author: Xiaoxuan Lei
-signature: Researcher
-email:
+signature: Human
+email: xiaoxuan.lei.claire@gmail.com
 
 # Menu items in the sidebar
 # Use a maximum of 3 items
@@ -20,15 +20,15 @@ polygon:
   id: ability
   data:
   - attribute: programming
-    value: 85
+    value: 70
   - attribute: creativity
-    value: 75
-  - attribute: photography
     value: 90
-  - attribute: diligence
-    value: 65
-  - attribute: math
-    value: 40
+  - attribute: math & machine learning
+    value: 85
+  - attribute: communication
+    value: 80
+  - attribute: neuroscience
+    value: 60
 
 # Social icons in the sidebar
 # use font awesome icon code in the 'icon:' value
@@ -36,12 +36,15 @@ social:
 #  - title: Google Scholar
 #    icon: ai-google-scholar
 #    link: https://scholar.google.com/citations?user=Qd8JumkAAAAJ
-#  - title: GitHub
-#    icon: fa-github
-#    link: https://github.com/KiddoZhu
+  - title: GitHub
+    icon: fa-github
+    link:  https://github.com/RainyFields
   - title: LinkedIn
     icon: fa-linkedin
     link: https://www.linkedin.com/in/xiaoxuanlei/
-#  - title: Twitter
-#    icon: fa-twitter
-#    link: https://x.com/zhu_zhaocheng
+  - title: X
+    icon: fa-twitter
+    link: https://x.com/xiaoxuan_lei
+  - title: Bluesky
+    icon: fa-bluesky
+    link: https://bsky.app/profile/xiaoxuanlei.bsky.social

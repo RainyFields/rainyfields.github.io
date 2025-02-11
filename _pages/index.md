@@ -7,30 +7,36 @@ pagination:
   collection: papers
   category:
     - selected
+gallery:
+  - title: A symphony of the far north
+    image: /assets/images/artworks/tombstone.jpg
+---
 
-[comment]: <> (gallery:)
+I am a Ph.D. candidate working at the intersection of **Artificial Intelligence** and **Computational Neuroscience**  at [McGill University][McGill] and [Mila - Quebec AI Institute][Mila]
 
-[comment]: <> (  - title: A symphony of the far north)
+My research focuses on developing **brain encoding-decoding models** of working memory in multi-task settings and unraveling the representation principles that govern **compositional generalization** in both **biological** and **artificial** agents. 
 
-[comment]: <> (    image: /assets/images/artworks/tombstone.jpg)
+Broadly, I am interested in developing tools in understanding the computational mechanisms underlying **cognitive flexibility, decision-making, and memory**, which are fundamental to intelligent systems. As a valuable testbed, **scaled models** provide an opportunity for exploration, and I actively work on integrating neuroscience insights to advance their **mechanistic interpretation**.I am always open to discussions and collaborations—[feel free to reach out][email]! 
 
-[comment]: <> (---)
+I keep following the latest advancements in Brain-Computer Interface (BCI) hardware, exploring how technological progress can push the boundaries of cognitive augmentation and, ultimately, the feasibility of "uploading the brain." 🧠 🚀
 
-random placeholder
 [Mila]: https://mila.quebec/en/
+[McGill]: https://www.mcgill.ca/
+[RU]: https://www.ru.nl/en
+[Donders]: https://www.ru.nl/en/donders-institute
+[UCAS]: https://english.ucas.ac.cn/
+[CV]: /file/cv.pdf
+[email]: xiaoxuan.lei.claire@gmail.com
 
-[comment]: <> ([UdeM]: https://www.umontreal.ca/en/)
 
-[comment]: <> ([PKU]: http://english.pku.edu.cn/)
+Education
+========
+{% include education.html %} 
 
-[comment]: <> ([Jian Tang]: https://jian-tang.com/)
-
-[comment]: <> ([CV]: /file/cv.pdf)
-
-[comment]: <> ([slides]: /file/phd_defense.pdf)
+For full details, see my [CV].
 
 
 Selected Publications
 =====================
-random placeholder
-[comment]: <> ({% include publications.html %})
+
+{% include publications.html %}
