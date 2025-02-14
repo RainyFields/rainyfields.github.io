@@ -1,6 +1,6 @@
 ---
 title: " iWISDM: Assessing instruction following in multimodal models at scale."
-image: /assets/images/papers/22024collas_iwisdm-thumbnail.jpg
+image: /assets/images/papers/2024collas_iwisdm-thumbnail.png
 conference: CoLLAs
 time: 2024.07
 authors:
